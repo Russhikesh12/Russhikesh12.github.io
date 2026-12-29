@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rushikesh Patil, Data Engineer</title>
+  <meta name="description" content="Data engineer in Pune building real-time CDC and batch pipelines with Debezium, Kafka, Flink, Iceberg, Azure Databricks and Delta Lake.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#161333">
+  <link rel="canonical" href="https://russhikesh12.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rushikesh Patil, Data Engineer">
+  <meta property="og:description" content="I turn raw change events into clean tables. Real-time CDC with Debezium, Kafka, Flink and Iceberg.">
+  <meta property="og:url" content="https://russhikesh12.github.io/">
+  <meta property="og:image" content="https://russhikesh12.github.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The headline “I turn raw change events into clean tables” beside tangled lines sorting into five coloured bands">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/BigShoulders-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/AlbertSans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      const saved = localStorage.getItem('theme');
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch {}
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rushikesh Patil",
+    "jobTitle": "Data Engineer",
+    "url": "https://russhikesh12.github.io/",
+    "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressCountry": "IN" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Savitribai Phule Pune University" },
+    "sameAs": ["https://www.linkedin.com/in/rushikesh-patil-b92526296/", "https://github.com/Russhikesh12"]
+  }
+  </script>
+  <script src="script.js" defer></script>
+  <script src="scenes.js" defer></script>
+  <script src="hero.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="top-in">
+      <a class="name" href="#main">Rushikesh Patil</a>
+      <button type="button" class="link-btn menu-btn" popovertarget="menu">Menu</button>
+      <nav id="menu" popover aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button type="button" class="link-btn js-only" id="theme">Light theme</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-h">
+      <canvas id="streams" class="streams" aria-hidden="true"></canvas>
+      <div class="hero-in">
+        <div class="hero-text">
+          <h1 id="hero-h"><span>I</span> <span>turn</span> <span>raw</span> <span>change</span> <span>events</span> <span>into</span> <span>clean</span> <span>tables</span></h1>
+          <p class="lede">I’m Rushikesh Patil, a data engineer in Pune, India, working on streaming and batch pipelines.</p>
+          <p class="actions">
+            <a class="btn primary" href="Rushikesh-Patil-Resume.pdf" download>Download resume</a>
+            <a class="btn" href="mailto:patilrushi2003@gmail.com">Email me</a>
+            <button type="button" class="link-btn js-only" id="motion">Pause motion</button>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="me" aria-labelledby="about-h">
+      <div class="wrap me-head">
+        <h2 id="about-h">About me</h2>
+        <p>I’m a data engineer in Pune and a 2026 Information Technology graduate. My pipelines keep every version of a row, so here is my own history kept the same way: when something changes, the old version closes and a new one opens.</p>
+      </div>
+      <ol class="versions" id="versions">
+        <li class="version">
+          <h3><button type="button" class="version-btn" aria-expanded="true" aria-controls="version-1">
+            <span class="when">2022 – <span class="until" data-end="2026">2026</span></span>
+            <span class="what">Student</span>
+          </button></h3>
+          <div class="version-more" id="version-1"><div><p>I studied for a Bachelor of Engineering in Information Technology at Savitribai Phule Pune University, and finished with a CGPA of 8.29.</p></div></div>
+        </li>
+        <li class="version">
+          <h3><button type="button" class="version-btn" aria-expanded="true" aria-controls="version-2">
+            <span class="when">June 2026 – <span class="until" data-end="Dec 2026">Dec 2026</span></span>
+            <span class="what">Data engineering intern</span>
+          </button></h3>
+          <div class="version-more" id="version-2"><div><p>I worked on change data capture with Debezium and Kafka, and on PyFlink jobs that keep SCD Type 2 history in Iceberg on Kubernetes.</p></div></div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="experience" class="job" aria-labelledby="exp-h">
+      <div class="wrap job-in">
+        <div class="job-side">
+          <div class="role">
+          <h2 id="exp-h">Developer-Intern, Data Engineering</h2>
+          <p>Calsoft, Pune<br>June 2026 – Dec 2026</p>
+          <p>I worked on a real-time change data capture pipeline, from the source databases to the cluster it runs on.</p>
+          </div>
+          <figure class="scene js-only">
+            <svg viewBox="0 0 600 330" aria-hidden="true" data-step="1" data-beat="1">
+              <g class="on-1"><text x="24" y="42" class="title">From databases to storage</text><text x="24" y="92">PostgreSQL</text><text x="24" y="238">MongoDB</text><text x="228" y="92">Kafka topics</text><text x="466" y="92">Ceph</text><path class="frame" d="M228 145H412"/><path class="frame" d="M228 205H412"/><path class="frame" d="M228 265H412"/></g>
+              <g class="on-2"><text x="24" y="42" class="title">One row, every version</text><g class="row-1"><text x="24" y="119">version 1</text><text x="576" y="119" text-anchor="end" class="state-open">current</text><text x="576" y="119" text-anchor="end" class="state-closed">closed</text></g><g class="row-2"><text x="24" y="191">version 2</text><text x="576" y="191" text-anchor="end" class="state-open">current</text><text x="576" y="191" text-anchor="end" class="state-closed">closed</text></g><g class="row-3"><text x="24" y="263">version 3</text><text x="576" y="263" text-anchor="end" class="state-open">current</text><text x="576" y="263" text-anchor="end" class="state-closed">closed</text></g></g>
+              <g class="on-3"><text x="24" y="42" class="title">Recovering from a crash</text><rect class="frame node-1" x="24" y="92" width="168" height="170" rx="8"/><text x="108" y="292" text-anchor="middle">node 1</text><rect class="frame node-2" x="216" y="92" width="168" height="170" rx="8"/><text x="300" y="292" text-anchor="middle">node 2</text><rect class="frame node-3" x="408" y="92" width="168" height="170" rx="8"/><text x="492" y="292" text-anchor="middle">node 3</text></g>
+              <g class="tiles"></g>
+            </svg>
+          </figure>
+        </div>
+        <div class="work">
+          <div>
+            <h3>Capturing every change</h3>
+            <p>Inserts, updates, deletes and schema changes stream out of PostgreSQL through Debezium. I extended capture to MongoDB, and wrote fault-tolerant Kafka consumers that commit an offset only after the write to storage is confirmed.</p>
+            <p class="tools">PostgreSQL, MongoDB, Debezium, Kafka Connect, Ceph</p>
+          </div>
+          <div>
+            <h3>Keeping the history</h3>
+            <p>PyFlink jobs check data quality, then keep SCD Type 2 history in Iceberg with exactly-once delivery. New tables are onboarded without writing code. I also contributed to a config-driven PySpark engine that curates Bronze data into Silver.</p>
+            <p class="tools">Flink SQL, PyFlink, Iceberg, PySpark, Jinja2</p>
+          </div>
+          <div>
+            <h3>Running it on Kubernetes</h3>
+            <p>I deployed Flink on a 3-node cluster, along with Kafka, Airflow, OpenMetadata and Apache Ranger. I tested crash recovery end to end on the live cluster, fixed Flink memory and Debezium tombstone failures, and wrote more than 4,000 lines of runbooks.</p>
+            <p class="tools">Kubernetes, Strimzi, Vault, External Secrets Operator</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <div class="wrap body">
+    <section id="projects" aria-labelledby="proj-h">
+      <h2 id="proj-h">Projects</h2>
+
+      <article class="project" id="project-spotify">
+        <h3>Spotify end‑to‑end Azure pipeline</h3>
+        <p class="about">A metadata-driven pipeline that loads incrementally from Azure SQL and ends in a governed star schema.</p>
+        <dl class="facts">
+          <div><dt>Flow</dt><dd>Azure SQL DB to ADLS Gen2, then Silver and Gold</dd></div>
+          <div><dt>Built with</dt><dd>Data Factory, Databricks, Delta Lake, Delta Live Tables, Unity Catalog, Jinja2</dd></div>
+        </dl>
+        <div class="scrolly">
+          <ol class="steps">
+            <li><h4>Load only what changed</h4><p>Metadata-driven Data Factory pipelines move data from Azure SQL DB to ADLS Gen2, with incremental CDC and backfills.</p></li>
+            <li><h4>Sort it into Silver</h4><p>Databricks Auto Loader, Structured Streaming and Jinja2 SQL load the files into Delta Lake tables.</p></li>
+            <li><h4>Model it for Gold</h4><p>Delta Live Tables builds a star schema with data quality expectations under Unity Catalog. SCD Type 2 keeps old versions of a row, like the outlined tile in <code>dim_user</code>.</p></li>
+            <li><h4>Ship it</h4><p>Databricks Asset Bundles and GitHub CI/CD deploy the pipeline.</p></li>
+          </ol>
+          <figure class="scene js-only">
+            <svg viewBox="0 0 600 430" aria-hidden="true" data-step="1">
+              <g class="on-1"><text x="24" y="42" class="title">Landing in ADLS Gen2</text><rect class="frame" x="32" y="84" width="170" height="244" rx="8"/><rect class="frame" x="268" y="122" width="94" height="206" rx="8"/><rect class="frame" x="428" y="198" width="94" height="130" rx="8"/><text x="117" y="364" text-anchor="middle">First load</text><text x="315" y="364" text-anchor="middle">Changes</text><text x="475" y="364" text-anchor="middle">Changes</text></g>
+              <g class="on-2"><text x="24" y="42" class="title">Silver tables</text><text x="24" y="107">streams</text><text x="24" y="173">users</text><text x="24" y="239">tracks</text><text x="24" y="305">artists</text><text x="24" y="371">dates</text></g>
+              <g class="on-3"><text x="24" y="42" class="title">Gold star schema</text><path class="join" d="M238 192L138 143M362 192L462 143M238 246L138 322M362 246L462 322"/><text x="50" y="88">dim_user</text><text x="550" y="88" text-anchor="end">dim_track</text><text x="50" y="400">dim_artist</text><text x="550" y="400" text-anchor="end">dim_date</text><text x="300" y="304" text-anchor="middle">fact_stream</text></g>
+              <g class="on-4"><text x="24" y="42" class="title">Databricks Asset Bundles</text><rect class="frame" x="20" y="130" width="250" height="190" rx="8"/><rect class="frame" x="330" y="130" width="250" height="190" rx="8"/><rect class="ghost" x="120.24000000000001" y="192.6" width="51.52" height="51.52" rx="8"/><rect class="ghost" x="31.0" y="165.0" width="38.64" height="25.76" rx="8"/><rect class="ghost" x="222.36" y="165.0" width="38.64" height="25.76" rx="8"/><rect class="ghost" x="31.0" y="262.52" width="38.64" height="25.76" rx="8"/><rect class="ghost" x="222.36" y="262.52" width="38.64" height="25.76" rx="8"/><path class="arrow" d="M279 225H320M311 216L320 225L311 234"/><text x="145" y="358" text-anchor="middle">dev</text><text x="455" y="358" text-anchor="middle">prod</text></g>
+              <g class="tiles"></g>
+            </svg>
+          </figure>
+        </div>
+      </article>
+
+      <article class="project" id="project-taxi">
+        <h3>NYC Taxi Azure lakehouse</h3>
+        <p class="about">Public taxi trip data taken from an API through Bronze, Silver and Gold layers to Power BI.</p>
+        <dl class="facts">
+          <div><dt>Flow</dt><dd>TLC API to Bronze, Silver and Gold, then Power BI</dd></div>
+          <div><dt>Built with</dt><dd>Data Factory, Azure Databricks, PySpark, Delta Lake, Power BI</dd></div>
+        </dl>
+        <div class="scrolly">
+          <ol class="steps">
+            <li><h4>Fetch the trips</h4><p>Dynamic, parameterized Data Factory pipelines ingest NYC Taxi data from the TLC API into ADLS Gen2.</p></li>
+            <li><h4>Transform with PySpark</h4><p>Azure Databricks turns Bronze into Silver, reaching storage through a Microsoft Entra service principal.</p></li>
+            <li><h4>Keep every version</h4><p>Gold tables are published in Delta Lake with versioning, so time travel can read an earlier state.</p></li>
+            <li><h4>Connect the report</h4><p>The Gold tables connect to Power BI.</p></li>
+          </ol>
+          <figure class="scene js-only">
+            <svg viewBox="0 0 600 430" aria-hidden="true" data-step="1">
+              <g class="on-1"><text x="24" y="42" class="title">Bronze in ADLS Gen2</text><text x="102" y="127">Jan</text><text x="242" y="127">Feb</text><text x="382" y="127">Mar</text><text x="522" y="127">Apr</text><text x="102" y="235">May</text><text x="242" y="235">Jun</text><text x="382" y="235">Jul</text><text x="522" y="235">Aug</text><text x="102" y="343">Sep</text><text x="242" y="343">Oct</text><text x="382" y="343">Nov</text><text x="522" y="343">Dec</text></g>
+              <g class="on-2"><text x="24" y="42" class="title">Silver on Databricks</text><rect class="frame" x="108" y="96" width="382" height="290" rx="8"/></g>
+              <g class="on-3"><text x="24" y="42" class="title">Gold Delta table</text><rect class="frame" x="28" y="306" width="246" height="76" rx="8"/><text x="286" y="352">version 0</text><rect class="frame" x="123" y="198" width="246" height="76" rx="8"/><text x="381" y="244">version 1</text><rect class="frame" x="218" y="90" width="246" height="76" rx="8"/><text x="476" y="136">version 2</text></g>
+              <g class="on-4"><text x="24" y="42" class="title">Trips by borough in Power BI</text><text x="24" y="105">Manhattan</text><text x="24" y="169">Queens</text><text x="24" y="233">Brooklyn</text><text x="24" y="297">Bronx</text><text x="24" y="361">Staten Is.</text></g>
+              <g class="tiles"></g>
+            </svg>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-h" class="split">
+      <div class="split-head skills-head">
+        <h2 id="skills-h">Skills</h2>
+        <div class="js-only">
+          <p>Pick a place to light up what I used there, or pick an underlined skill to see where I used it.</p>
+          <div class="places" id="places">
+            <button type="button" class="btn" data-place="internship" aria-pressed="false">Internship</button>
+            <button type="button" class="btn" data-place="spotify" aria-pressed="false">Spotify</button>
+            <button type="button" class="btn" data-place="taxi" aria-pressed="false">NYC Taxi</button>
+          </div>
+          <p class="used" id="used" role="status"></p>
+        </div>
+      </div>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd><ul><li data-in="internship">Python</li><li data-in="internship spotify">SQL</li><li data-in="internship taxi">PySpark</li><li data-in="internship spotify">Jinja2</li><li>YAML</li></ul></dd></div>
+        <div><dt>Streaming and CDC</dt><dd><ul><li data-in="internship">Apache Kafka</li><li data-in="internship">Kafka Connect</li><li data-in="internship">Debezium</li><li data-in="internship">Apache Flink</li></ul></dd></div>
+        <div><dt>Lakehouse and batch</dt><dd><ul><li data-in="internship taxi">Apache Spark</li><li data-in="internship">Apache Iceberg</li><li data-in="spotify taxi">Delta Lake</li><li data-in="spotify">Delta Live Tables</li><li data-in="internship spotify taxi">Medallion Architecture</li><li data-in="internship">Ceph</li></ul></dd></div>
+        <div><dt>Databases and BI</dt><dd><ul><li data-in="internship">PostgreSQL</li><li data-in="internship">MongoDB</li><li>MySQL</li><li data-in="spotify">Azure SQL Database</li><li data-in="taxi">Power BI</li></ul></dd></div>
+        <div><dt>Orchestration and governance</dt><dd><ul><li data-in="spotify taxi">Azure Data Factory</li><li data-in="spotify">Unity Catalog</li><li data-in="internship">OpenMetadata</li></ul></dd></div>
+        <div><dt>Cloud and DevOps</dt><dd><ul><li data-in="spotify taxi">Microsoft Azure</li><li data-in="spotify taxi">Azure Databricks</li><li data-in="internship">Kubernetes</li><li data-in="internship">HashiCorp Vault</li><li data-in="internship">External Secrets Operator</li><li data-in="spotify">Git</li><li>Linux</li></ul></dd></div>
+        <div><dt>Concepts</dt><dd><ul><li data-in="internship spotify taxi">ETL/ELT</li><li data-in="internship spotify">Change Data Capture</li><li data-in="internship spotify">SCD Type 2</li><li data-in="spotify">Data Modeling</li><li data-in="internship">Stateful Stream Processing</li><li data-in="internship">Exactly-Once Processing</li><li data-in="spotify">Metadata-Driven Pipelines</li><li data-in="internship spotify">Data Quality</li><li data-in="internship">Schema Evolution</li></ul></dd></div>
+      </dl>
+    </section>
+
+  </div>
+
+  <section id="education" class="edu" aria-labelledby="edu-h">
+    <div class="wrap">
+      <h2 id="edu-h">Bachelor of Engineering, Information Technology</h2>
+      <p class="school">Savitribai Phule Pune University<br>2022 – 2026</p>
+      <div class="grade"><p><strong>8.29</strong> CGPA</p><div class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </div>
+  </section>
+  </main>
+
+  <footer id="contact" class="contact">
+    <div class="bands" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="wrap contact-in">
+      <div class="contact-head">
+        <h2>Get in touch</h2>
+        <p>Pune, India</p>
+      </div>
+      <ul class="ways">
+        <li><a href="mailto:patilrushi2003@gmail.com"><span>Email</span> <strong>patilrushi2003@gmail.com</strong></a></li>
+        <li><a href="tel:+919403193910"><span>Phone</span> <strong>+91 94031 93910</strong></a></li>
+        <li><a href="https://www.linkedin.com/in/rushikesh-patil-b92526296/"><span>LinkedIn</span> <strong>Rushikesh Patil</strong></a></li>
+        <li><a href="https://github.com/Russhikesh12"><span>GitHub</span> <strong>Russhikesh12</strong></a></li>
+        <li><a href="Rushikesh-Patil-Resume.pdf" download><span>Resume</span> <strong>Download PDF</strong></a></li>
+      </ul>
+    </div>
+    <div class="wrap end">
+      <p>Rushikesh Patil, Data Engineer</p>
+      <a href="#main">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
